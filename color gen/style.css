@@ -99,7 +99,8 @@ h1::after{
 }
 .copy-btn{
     cursor: pointer;
-    color: #667eea;
+    color: #64748b;
+    transition: color 0.2px;
     
 }
 .copy-btn:hover{
